@@ -1,103 +1,82 @@
-import Image from "next/image";
+"use client";
 
-export default function Home() {
+import React from "react";
+
+const CreativeHassanStudio: React.FC = () => {
+  const splitSections = [
+    {
+      img: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?crop=entropy&cs=tinysrgb&fit=max&w=600&q=80",
+      title: "Modern Design",
+      desc: "Creative UI/UX and branding projects by Hassan."
+    },
+    {
+      img: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?crop=entropy&cs=tinysrgb&fit=max&w=600&q=80",
+      title: "Photography",
+      desc: "Professional photography with creative vision."
+    }
+  ];
+
+  const masonryProjects = [
+    "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&w=400&q=80",
+    "https://images.unsplash.com/photo-1504198453319-5ce911bafcde?crop=entropy&cs=tinysrgb&fit=max&w=400&q=80",
+    "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?crop=entropy&cs=tinysrgb&fit=max&w=400&q=80",
+    "https://images.unsplash.com/photo-1506765515384-028b60a970df?crop=entropy&cs=tinysrgb&fit=max&w=400&q=80",
+    "https://images.unsplash.com/photo-1498050108023-c5249f4df085?crop=entropy&cs=tinysrgb&fit=max&w=400&q=80"
+  ];
+
+  const heroImg = "https://images.unsplash.com/photo-1504198458649-3128b932f49b?crop=entropy&cs=tinysrgb&fit=max&w=1200&q=80";
+
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div className="bg-gray-50 min-h-screen font-sans text-gray-800">
+      {/* Header */}
+      <header className="bg-gray-900 text-white px-8 py-4 flex justify-between items-center shadow-md sticky top-0 z-50">
+        <h1 className="text-2xl font-bold">Creative Hassan Studio</h1>
+        <nav className="flex gap-6 font-medium">
+          <a href="#split" className="hover:text-gray-300 transition">Services</a>
+          <a href="#masonry" className="hover:text-gray-300 transition">Projects</a>
+          <a href="#contact" className="hover:text-gray-300 transition">Contact</a>
+        </nav>
+      </header>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      {/* Hero Section */}
+      <section className="relative w-full h-96 mt-6 mx-8 rounded-3xl overflow-hidden shadow-xl">
+        <img src={heroImg} alt="Hero Hassan" className="w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-black/30 flex flex-col justify-center items-center text-center">
+          <h2 className="text-5xl font-extrabold text-white">Innovate & Inspire with Hassan</h2>
+          <p className="mt-3 text-xl text-white/90">Creative projects in design, photography, and digital art.</p>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+      </section>
+
+      {/* Split Sections */}
+      <section id="split" className="mt-16 space-y-16">
+        {splitSections.map((section, i) => (
+          <div key={i} className={`flex flex-col md:flex-row ${i % 2 === 0 ? "" : "md:flex-row-reverse"} items-center mx-8 gap-8`}>
+            <div className="md:w-1/2">
+              <h3 className="text-3xl font-bold mb-4">{section.title}</h3>
+              <p className="text-gray-700">{section.desc}</p>
+            </div>
+            <div className="md:w-1/2">
+              <img src={section.img} alt={section.title} className="rounded-xl shadow-lg w-full h-64 object-cover" />
+            </div>
+          </div>
+        ))}
+      </section>
+
+      {/* Masonry Projects */}
+      <section id="masonry" className="p-8 columns-1 sm:columns-2 lg:columns-3 gap-4 space-y-4">
+        {masonryProjects.map((img, i) => (
+          <div key={i} className="mb-4 break-inside rounded-xl overflow-hidden shadow-lg">
+            <img src={img} alt={`Project ${i}`} className="w-full object-cover" />
+          </div>
+        ))}
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-gray-900 text-center py-6 text-gray-300 text-sm mt-12">
+        © {new Date().getFullYear()} Creative Hassan Studio
       </footer>
     </div>
   );
-}
+};
+
+export default CreativeHassanStudio;
